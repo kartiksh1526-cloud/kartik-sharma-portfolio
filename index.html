@@ -3,52 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kartik Sharma — Software, Web &amp; AI/ML Developer | BCA Portfolio</title>
-  <meta name="description" content="Portfolio of Kartik Sharma — BCA 1st Year student at Tecnia Institute of Advanced Studies (GGSIPU), New Delhi. Focused on Web Development, App Development, AI/ML, Python, and C." />
-  <meta name="theme-color" content="#FFFFFF" />
-  <meta property="og:title" content="Kartik Sharma — Web, App &amp; AI/ML Developer" />
+  <title>Kartik Sharma — Funky Web, App &amp; AI/ML Builder</title>
+  <meta name="description" content="Kartik Sharma — BCA 1st Year developer at Tecnia Institute of Advanced Studies (GGSIPU), New Delhi. Building Web, App, and AI/ML projects with Python and C." />
+  <meta name="theme-color" content="#0D071A" />
+  <meta property="og:title" content="Kartik Sharma — Web, App &amp; AI/ML Builder" />
   <meta property="og:description" content="BCA 1st Year @ TIAS, New Delhi · SIH 2026 Selected, 1× College Hackathon Winner, #2 CTF Flag Hunt, Technovision Graphic Designer." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_IN" />
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Clean Executive Header -->
-  <header class="header" id="top">
-    <div class="container header-inner">
+  <!-- Synth-Pop Background Grid & Glowing Aurora Orbs -->
+  <div class="synth-grid" aria-hidden="true"></div>
+  <div class="orb orb-magenta" aria-hidden="true"></div>
+  <div class="orb orb-cyan" aria-hidden="true"></div>
+  <div class="orb orb-tangerine" aria-hidden="true"></div>
+
+  <!-- Floating Glass Header -->
+  <header class="topbar" id="top">
+    <div class="container topbar-inner">
       <a href="#top" class="brand">
-        <span class="brand-mark">KS</span>
-        <span class="brand-text">Kartik Sharma</span>
+        <span class="brand-spin" aria-hidden="true">✦</span>
+        <span class="brand-name">kartik<span>.mix</span></span>
       </a>
 
-      <nav class="nav" aria-label="Primary Navigation">
-        <a href="#projects">Projects</a>
-        <a href="#achievements">Achievements</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#work" class="active">Builds</a>
+        <a href="#wins">Wins</a>
         <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
+        <a href="#skills">Stack</a>
         <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
+        <a href="#contact">Connect</a>
       </nav>
 
-      <div class="header-actions">
-        <button type="button" class="btn-nav-resume" id="open-resume-btn">Resume</button>
-        <button type="button" class="menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+      <div class="topbar-right">
+        <button type="button" class="btn-neon-pill" id="open-resume-btn">
+          <span>Resume</span>
+          <span aria-hidden="true">↗</span>
+        </button>
+        <button type="button" class="menu-toggle" id="mobile-menu-btn" aria-label="Open navigation" aria-expanded="false">
           <span></span><span></span>
         </button>
       </div>
     </div>
 
-    <div class="mobile-nav" id="mobile-nav" hidden>
-      <a href="#projects">Projects</a>
-      <a href="#achievements">Achievements</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
+    <div class="mobile-menu" id="mobile-nav" hidden>
+      <a href="#work">01 · Builds</a>
+      <a href="#wins">02 · Wins</a>
+      <a href="#experience">03 · Experience</a>
+      <a href="#skills">04 · Tech Stack</a>
+      <a href="#education">05 · Education</a>
+      <a href="#contact">06 · Connect</a>
     </div>
   </header>
 
@@ -56,277 +65,322 @@
     <!-- Hero Section -->
     <section class="hero container">
       <div class="hero-grid">
-        <div class="hero-content">
-          <p class="eyebrow">BCA 1ST YEAR · TECNIA INSTITUTE OF ADVANCED STUDIES (GGSIPU)</p>
+        <div class="hero-left">
+          <div class="funky-badge-row">
+            <span class="glow-badge">BCA 1ST YEAR · TIAS NEW DELHI</span>
+            <span class="sticker-tilt">LVL 01 BUILDER</span>
+          </div>
+
           <h1 class="hero-title">
-            Kartik Sharma
-            <span>Web, App &amp; AI/ML Developer</span>
+            <span class="hero-hi">Yo, I’m</span>
+            <span class="gradient-name">Kartik Sharma</span>
+            <span class="hero-subline">Spinning up Web, App &amp; AI/ML builds that hit different.</span>
           </h1>
-          <p class="hero-desc">
-            First-year Bachelor of Computer Applications student based in New Delhi, building
-            practical applications across <strong>Web Development</strong>, <strong>App Development</strong>,
-            and <strong>AI/ML</strong> with core foundations in <strong>Python</strong> and <strong>C</strong>.
-            Selected for Smart India Hackathon (SIH) 2026 and Graphic Designer for Technovision 2026.
+
+          <p class="hero-copy">
+            First-year Bachelor of Computer Applications student at
+            <strong>Tecnia Institute of Advanced Studies (GGSIPU)</strong>, turning
+            <strong>Python</strong>, <strong>C</strong>, and modern frontend stacks into real
+            hackathon prototypes, mobile utilities, and bold visual experiences.
           </p>
 
+          <div class="hero-chips">
+            <span class="pop-chip pop-cyan">SIH 2026 Selected</span>
+            <span class="pop-chip pop-magenta">1× College Hackathon Winner</span>
+            <span class="pop-chip pop-orange">#2 CTF Flag Hunt</span>
+            <span class="pop-chip pop-violet">Technovision ’26 Designer</span>
+          </div>
+
           <div class="hero-actions">
-            <a href="#projects" class="btn-primary">View Projects</a>
-            <button type="button" class="btn-secondary" id="hero-resume-btn">View Resume</button>
-            <a href="#contact" class="btn-text">Contact Me →</a>
+            <a href="#work" class="btn-funky btn-grad">Explore Builds ↓</a>
+            <button type="button" class="btn-funky btn-glass" id="hero-resume-btn">Full Resume ↗</button>
+            <a href="#contact" class="btn-funky btn-outline-cyan">Connect →</a>
           </div>
         </div>
 
-        <!-- Clean Executive Snapshot Card -->
-        <aside class="profile-card" aria-label="Profile Summary">
-          <div class="profile-card-head">
-            <span class="mono-tag">PROFILE OVERVIEW</span>
-            <span class="status-tag">Open to Opportunities</span>
+        <!-- Funky Right: Retro-Synth Mixtape / Code Deck -->
+        <aside class="synth-deck" aria-label="Kartik Sharma Synth Deck">
+          <div class="deck-top">
+            <div class="deck-leds" aria-hidden="true">
+              <span class="led led-pink"></span>
+              <span class="led led-cyan"></span>
+              <span class="led led-amber"></span>
+            </div>
+            <span class="deck-tag">MIX // KARTIK-26</span>
           </div>
 
-          <dl class="profile-rows">
-            <div>
-              <dt>Education</dt>
-              <dd>BCA (1st Semester) · TIAS, New Delhi</dd>
+          <div class="deck-screen">
+            <div class="deck-screen-row">
+              <span class="mono-cyan">NOW BUILDING</span>
+              <span class="mono-pink">NEW DELHI</span>
             </div>
-            <div>
-              <dt>Core Domains</dt>
-              <dd>Web Dev · App Dev · AI / ML</dd>
+            <div class="deck-big">Web · App · AI</div>
+            <div class="equalizer" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
             </div>
-            <div>
-              <dt>Languages</dt>
-              <dd>Python, C, JavaScript, TypeScript, SQL</dd>
+          </div>
+
+          <div class="deck-reels">
+            <div class="reel-box">
+              <span class="reel-label">PRIMARY</span>
+              <strong>Python &amp; C</strong>
             </div>
-            <div>
-              <dt>Key Milestones</dt>
-              <dd>SIH 2026 Selected · 1× Hackathon Winner · #2 CTF</dd>
+            <div class="reel-box">
+              <span class="reel-label">ARENAS</span>
+              <strong>3 Hacks · #2 CTF</strong>
             </div>
-            <div>
-              <dt>Campus Role</dt>
-              <dd>Graphic Designer — Technovision 2026</dd>
+            <div class="reel-box">
+              <span class="reel-label">QUALIFIED</span>
+              <strong>SIH 2026</strong>
             </div>
-            <div>
-              <dt>Strengths</dt>
-              <dd>Quick Learner · Team-Oriented · Adaptable</dd>
+            <div class="reel-box">
+              <span class="reel-label">CAMPUS</span>
+              <strong>Technovision GD</strong>
             </div>
-          </dl>
+          </div>
+
+          <div class="deck-bottom">
+            <span>STATUS: OPEN FOR INTERNSHIPS</span>
+            <span class="deck-live">● READY</span>
+          </div>
         </aside>
       </div>
     </section>
 
-    <!-- 01. Projects Section -->
-    <section class="section container" id="projects">
+    <!-- Diagonal Funky Ribbon -->
+    <div class="ribbon-wrap" aria-label="Core Skills Ribbon">
+      <div class="ribbon-track">
+        <span>WEB DEVELOPMENT</span><em>◆</em>
+        <span>APP DEVELOPMENT</span><em>◆</em>
+        <span>AI / ML EXPERIMENTS</span><em>◆</em>
+        <span>PYTHON &amp; C</span><em>◆</em>
+        <span>SIH 2026 SELECTED</span><em>◆</em>
+        <span>1× HACKATHON WINNER</span><em>◆</em>
+        <span>#2 CTF FLAG HUNT</span><em>◆</em>
+        <span>TECHNOVISION DESIGNER</span><em>◆</em>
+        <!-- Duplicate -->
+        <span>WEB DEVELOPMENT</span><em>◆</em>
+        <span>APP DEVELOPMENT</span><em>◆</em>
+        <span>AI / ML EXPERIMENTS</span><em>◆</em>
+        <span>PYTHON &amp; C</span><em>◆</em>
+        <span>SIH 2026 SELECTED</span><em>◆</em>
+        <span>1× HACKATHON WINNER</span><em>◆</em>
+        <span>#2 CTF FLAG HUNT</span><em>◆</em>
+        <span>TECHNOVISION DESIGNER</span><em>◆</em>
+      </div>
+    </div>
+
+    <!-- 01 // Builds Deck -->
+    <section id="work" class="section container">
       <div class="section-head">
         <div>
-          <span class="section-label">01 · Projects</span>
-          <h2 class="section-title">Selected Builds</h2>
-          <p class="section-sub">Demo showcase projects across Web, App, and AI/ML (updating with GitHub repositories soon).</p>
+          <span class="sec-kicker kicker-cyan">01 // FEATURED BUILDS</span>
+          <h2 class="sec-title">The Project <span class="text-gradient">Arcade</span></h2>
+          <p class="sec-sub">Four demo prototypes across Web, App, and AI/ML (GitHub repositories updating soon).</p>
         </div>
 
-        <div class="filter-tabs" role="group" aria-label="Filter projects">
-          <button type="button" class="filter-btn active" data-filter="all">All</button>
-          <button type="button" class="filter-btn" data-filter="web">Web Dev</button>
-          <button type="button" class="filter-btn" data-filter="app">App Dev</button>
-          <button type="button" class="filter-btn" data-filter="ai">AI / ML</button>
+        <div class="filter-bar" role="group" aria-label="Filter builds">
+          <button type="button" class="fbtn active" data-filter="all">All (4)</button>
+          <button type="button" class="fbtn" data-filter="web">Web Dev</button>
+          <button type="button" class="fbtn" data-filter="app">App Dev</button>
+          <button type="button" class="fbtn" data-filter="ai">AI / ML</button>
         </div>
       </div>
 
-      <div class="projects-grid" id="projects-grid"></div>
+      <div class="builds-grid" id="projects-grid"></div>
     </section>
 
-    <!-- 02. Achievements Section -->
-    <section class="section container" id="achievements">
+    <!-- 02 // Wins & Trophies -->
+    <section id="wins" class="section container">
       <div class="section-head">
         <div>
-          <span class="section-label">02 · Achievements</span>
-          <h2 class="section-title">Hackathons &amp; Competitions</h2>
+          <span class="sec-kicker kicker-magenta">02 // SCOREBOARD</span>
+          <h2 class="sec-title">Hackathons &amp; <span class="text-gradient">CTF Runs</span></h2>
         </div>
       </div>
 
-      <div class="achievements-grid">
-        <article class="card card-accent">
-          <div class="card-meta">
-            <span class="pill pill-navy">SIH 2026</span>
-            <span class="mono-muted">2026</span>
+      <div class="wins-grid">
+        <article class="neon-card neon-cyan">
+          <div class="nc-head">
+            <span class="nc-badge badge-cyan">SIH 2026</span>
+            <span class="nc-year">2026</span>
           </div>
           <h3>Selected for Smart India Hackathon 2026</h3>
-          <p>Cleared the college internal screening round at Tecnia Institute of Advanced Studies with a functional prototype to represent the institute at SIH 2026.</p>
+          <p>Cleared the internal college screening round at Tecnia Institute of Advanced Studies with a functional prototype to represent TIAS at SIH 2026.</p>
         </article>
 
-        <article class="card">
-          <div class="card-meta">
-            <span class="pill pill-blue">1st Place</span>
-            <span class="mono-muted">2026</span>
+        <article class="neon-card neon-magenta">
+          <div class="nc-head">
+            <span class="nc-badge badge-magenta">1st Place</span>
+            <span class="nc-year">2026</span>
           </div>
-          <h3>College Hackathon Winner</h3>
-          <p>Won 1st place in a college-level hackathon by designing, building, and presenting a working MVP under strict sprint constraints.</p>
+          <h3>1× College Hackathon Winner</h3>
+          <p>Won 1st place in a college-level hackathon by building and pitching a working MVP under strict sprint deadlines.</p>
         </article>
 
-        <article class="card">
-          <div class="card-meta">
-            <span class="pill">#2 Rank</span>
-            <span class="mono-muted">2026</span>
+        <article class="neon-card neon-orange">
+          <div class="nc-head">
+            <span class="nc-badge badge-orange">#2 Place</span>
+            <span class="nc-year">2026</span>
           </div>
           <h3>CTF Flag Hunt — Runner-Up</h3>
-          <p>Secured #2 overall placement in Capture The Flag challenges covering web inspection, OSINT, cipher decoding, and Python scripting.</p>
+          <p>Placed #2 overall by solving web inspection, OSINT, cipher, and Python scripting challenges.</p>
         </article>
 
-        <article class="card">
-          <div class="card-meta">
-            <span class="pill">3 Events</span>
-            <span class="mono-muted">2026</span>
+        <article class="neon-card neon-violet">
+          <div class="nc-head">
+            <span class="nc-badge badge-violet">3 Events</span>
+            <span class="nc-year">2026</span>
           </div>
-          <h3>Competitive Hackathon Sprints</h3>
-          <p>Participated in 3 hackathons during 1st year, contributing across frontend architecture, API integration, and rapid product prototyping.</p>
+          <h3>3 Hackathons Shipped</h3>
+          <p>Competed in 3 hackathons in my first year, building frontend UIs, API workflows, and rapid product prototypes.</p>
         </article>
       </div>
     </section>
 
-    <!-- 03. Experience Section -->
-    <section class="section container" id="experience">
+    <!-- 03 // Experience & Campus -->
+    <section id="experience" class="section container">
       <div class="section-head">
         <div>
-          <span class="section-label">03 · Experience</span>
-          <h2 class="section-title">Campus Leadership &amp; Readiness</h2>
+          <span class="sec-kicker kicker-orange">03 // EXPERIENCE</span>
+          <h2 class="sec-title">Campus &amp; <span class="text-gradient">Creative Ops</span></h2>
         </div>
       </div>
 
-      <div class="experience-grid">
-        <article class="card">
-          <div class="card-meta">
-            <span class="pill pill-navy">College Fest</span>
-            <span class="mono-muted">Nov – Dec 2026</span>
+      <div class="exp-grid">
+        <article class="neon-card neon-magenta">
+          <div class="nc-head">
+            <span class="nc-badge badge-magenta">Technovision 2026</span>
+            <span class="nc-year">Nov – Dec 2026</span>
           </div>
-          <h3>Graphic Designer — Technovision 2026</h3>
-          <p class="role-sub">Tecnia Institute of Advanced Studies</p>
-          <ul class="clean-list">
-            <li>Designed high-resolution event posters, stage banners, and social media visuals using Adobe Photoshop and Canva.</li>
-            <li>Collaborated with fest coordinators to translate event briefs into consistent visual identities on tight deadlines.</li>
+          <h3>Graphic Designer — Technovision</h3>
+          <p class="nc-sub">Tecnia Institute of Advanced Studies · Annual Tech Festival</p>
+          <ul class="nc-list">
+            <li>Designed high-impact posters, stage banners, and social media visuals using Adobe Photoshop and Canva.</li>
+            <li>Collaborated with fest coordinators to deliver sharp visual assets on tight festival deadlines.</li>
           </ul>
         </article>
 
-        <article class="card">
-          <div class="card-meta">
-            <span class="pill">Current Status</span>
-            <span class="mono-muted">Present</span>
+        <article class="neon-card neon-cyan">
+          <div class="nc-head">
+            <span class="nc-badge badge-cyan">Fresher</span>
+            <span class="nc-year">Present</span>
           </div>
-          <h3>Fresher — Aspiring IT &amp; Software Developer</h3>
-          <p class="role-sub">Seeking Entry-Level Opportunities &amp; Internships</p>
-          <ul class="clean-list">
-            <li>Building full-stack web, mobile, and Python/C projects alongside 1st-semester BCA coursework.</li>
-            <li>Eager to contribute strong problem-solving, adaptability, and clean UI execution to engineering teams.</li>
+          <h3>Aspiring Software &amp; AI/ML Developer</h3>
+          <p class="nc-sub">Seeking Entry-Level Opportunities &amp; Internships</p>
+          <ul class="nc-list">
+            <li>Building Web, App, Python, and C projects alongside 1st-semester BCA coursework.</li>
+            <li>Fast learner known for positive energy, teamwork, and adapting quickly under deadlines.</li>
           </ul>
         </article>
       </div>
     </section>
 
-    <!-- 04. Technical Skills Section -->
-    <section class="section container" id="skills">
+    <!-- 04 // Interactive Neon Stack -->
+    <section id="skills" class="section container">
       <div class="section-head">
         <div>
-          <span class="section-label">04 · Technical Skills</span>
-          <h2 class="section-title">Stack &amp; Core Competencies</h2>
+          <span class="sec-kicker kicker-cyan">04 // TECH STACK</span>
+          <h2 class="sec-title">Tools in <span class="text-gradient">Rotation</span></h2>
         </div>
       </div>
 
-      <div class="skills-layout">
-        <div class="skills-categories">
-          <div class="skill-group">
-            <h3>Programming Languages</h3>
-            <div class="tag-list">
-              <span>Python</span><span>C</span><span>JavaScript</span><span>TypeScript</span><span>HTML5</span><span>CSS3</span><span>SQL</span>
-            </div>
+      <div class="stack-grid">
+        <article class="stack-card stack-cyan">
+          <h3>Programming</h3>
+          <div class="stack-pills">
+            <span>Python</span><span>C</span><span>JavaScript</span><span>TypeScript</span><span>HTML5</span><span>CSS3</span><span>SQL</span>
           </div>
+        </article>
 
-          <div class="skill-group">
-            <h3>Web &amp; App Development</h3>
-            <div class="tag-list">
-              <span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Node.js</span><span>Express</span><span>React Native</span><span>Capacitor</span><span>REST APIs</span>
-            </div>
+        <article class="stack-card stack-magenta">
+          <h3>Web &amp; App Dev</h3>
+          <div class="stack-pills">
+            <span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Node.js</span><span>Express</span><span>React Native</span><span>Capacitor</span><span>REST APIs</span>
           </div>
+        </article>
 
-          <div class="skill-group">
-            <h3>AI / ML &amp; Data</h3>
-            <div class="tag-list">
-              <span>NumPy</span><span>Pandas</span><span>Scikit-Learn</span><span>OpenCV</span><span>LLM APIs</span><span>Prompt Engineering</span>
-            </div>
+        <article class="stack-card stack-orange">
+          <h3>AI &amp; Machine Learning</h3>
+          <div class="stack-pills">
+            <span>NumPy</span><span>Pandas</span><span>Scikit-Learn</span><span>OpenCV</span><span>LLM APIs</span><span>Prompt Engineering</span>
           </div>
+        </article>
 
-          <div class="skill-group">
-            <h3>Design, Productivity &amp; Tools</h3>
-            <div class="tag-list">
-              <span>Adobe Photoshop</span><span>Figma</span><span>Canva</span><span>MS Office</span><span>Git</span><span>GitHub</span><span>Firebase</span><span>PostgreSQL</span><span>Vercel</span>
-            </div>
+        <article class="stack-card stack-violet">
+          <h3>Design, Tools &amp; DB</h3>
+          <div class="stack-pills">
+            <span>Adobe Photoshop</span><span>Figma</span><span>Canva</span><span>MS Office</span><span>Git</span><span>GitHub</span><span>Firebase</span><span>PostgreSQL</span><span>Vercel</span>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
-    <!-- 05. Education Section -->
-    <section class="section container" id="education">
+    <!-- 05 // Education -->
+    <section id="education" class="section container">
       <div class="section-head">
         <div>
-          <span class="section-label">05 · Education</span>
-          <h2 class="section-title">Academic Background</h2>
+          <span class="sec-kicker kicker-magenta">05 // EDUCATION</span>
+          <h2 class="sec-title">Academic <span class="text-gradient">Track</span></h2>
         </div>
       </div>
 
       <div class="edu-grid">
-        <article class="card card-accent">
-          <div class="card-meta">
-            <span class="pill pill-navy">Present</span>
-            <span class="mono-muted">1st Semester</span>
+        <article class="neon-card neon-cyan">
+          <div class="nc-head">
+            <span class="nc-badge badge-cyan">Present</span>
+            <span class="nc-year">1st Semester</span>
           </div>
           <h3>Bachelor of Computer Applications (BCA)</h3>
-          <p class="role-sub">Tecnia Institute of Advanced Studies (GGSIPU), New Delhi</p>
-          <p>Coursework in C Programming, Web Technologies, Computer Fundamentals, and Mathematics.</p>
+          <p class="nc-sub">Tecnia Institute of Advanced Studies (GGSIPU)</p>
+          <p>Coursework in Programming in C, Web Technologies, Computer Fundamentals, and Mathematics.</p>
         </article>
 
-        <article class="card">
-          <div class="card-meta">
-            <span class="pill">Class XII</span>
-            <span class="mono-muted">2026</span>
+        <article class="neon-card">
+          <div class="nc-head">
+            <span class="nc-badge badge-violet">Class XII</span>
+            <span class="nc-year">2026</span>
           </div>
           <h3>Senior Secondary — Commerce</h3>
-          <p class="role-sub">Kendriya Vidyalaya, Janakpuri</p>
-          <p>Completed Senior Secondary board examination with <strong>68% marks</strong>.</p>
+          <p class="nc-sub">Kendriya Vidyalaya, Janakpuri</p>
+          <p>Completed Class XII board examination with <strong>68% marks</strong>.</p>
         </article>
 
-        <article class="card">
-          <div class="card-meta">
-            <span class="pill">Class X</span>
-            <span class="mono-muted">2024</span>
+        <article class="neon-card">
+          <div class="nc-head">
+            <span class="nc-badge badge-orange">Class X</span>
+            <span class="nc-year">2024</span>
           </div>
           <h3>Secondary School</h3>
-          <p class="role-sub">Kendriya Vidyalaya, Janakpuri</p>
-          <p>Completed Secondary board examination with <strong>71% marks</strong>.</p>
+          <p class="nc-sub">Kendriya Vidyalaya, Janakpuri</p>
+          <p>Completed Class X board examination with <strong>71% marks</strong>.</p>
         </article>
       </div>
     </section>
 
-    <!-- 06. Contact Section -->
-    <section class="section container" id="contact">
-      <div class="contact-card">
-        <div class="contact-copy">
-          <span class="section-label">06 · Contact</span>
-          <h2 class="section-title">Get in Touch</h2>
-          <p class="section-sub">
-            Open to internships, entry-level developer opportunities, and hackathon collaborations. Based in New Delhi, India.
+    <!-- 06 // Connect Deck -->
+    <section id="contact" class="section container">
+      <div class="connect-box">
+        <div class="connect-top">
+          <span class="sec-kicker kicker-cyan">06 // CONNECT</span>
+          <h2 class="sec-title">Let’s build something <span class="text-gradient">electric.</span></h2>
+          <p class="sec-sub">
+            Open to internships, entry-level roles, and hackathon collaborations. Based in New Delhi, India.
           </p>
         </div>
 
-        <div class="contact-links">
-          <div class="contact-row">
-            <a href="mailto:kartiksh1526@gmail.com" class="btn-primary">kartiksh1526@gmail.com</a>
-            <button type="button" class="btn-secondary" id="copy-email-btn">Copy Email</button>
-            <a href="tel:+918882736325" class="btn-secondary">+91 88827 36325</a>
-            <button type="button" class="btn-secondary" id="copy-phone-btn">Copy Phone</button>
-          </div>
+        <div class="connect-actions">
+          <a href="mailto:kartiksh1526@gmail.com" class="btn-funky btn-grad">kartiksh1526@gmail.com ↗</a>
+          <button type="button" class="btn-funky btn-glass" id="copy-email-btn">Copy Email</button>
+          <a href="tel:+918882736325" class="btn-funky btn-glass">+91 88827 36325 ↗</a>
+          <button type="button" class="btn-funky btn-glass" id="copy-phone-btn">Copy Phone</button>
+        </div>
 
-          <div class="contact-row">
-            <a href="https://github.com/kartiksh1526-cloud" target="_blank" rel="noopener noreferrer" class="link-chip">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/kartik-sharma-6b3058441/" target="_blank" rel="noopener noreferrer" class="link-chip">LinkedIn ↗</a>
-            <button type="button" class="link-chip link-chip-accent" id="contact-resume-btn">View Full Resume</button>
-          </div>
+        <div class="connect-socials">
+          <a href="https://github.com/kartiksh1526-cloud" target="_blank" rel="noopener noreferrer" class="social-chip">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/kartik-sharma-6b3058441/" target="_blank" rel="noopener noreferrer" class="social-chip">LinkedIn ↗</a>
+          <button type="button" class="social-chip social-chip-hot" id="contact-resume-btn">Full Resume ↗</button>
         </div>
       </div>
     </section>
@@ -337,12 +391,12 @@
     <a href="#top">Back to top ↑</a>
   </footer>
 
-  <!-- Project Details Modal -->
+  <!-- Project Inspect Modal -->
   <div class="modal-overlay" id="project-modal" hidden aria-hidden="true">
-    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="pm-title">
       <div class="modal-top">
-        <span class="mono-tag" id="pm-kicker">PROJECT DETAILS</span>
-        <button type="button" class="icon-close" id="pm-close" aria-label="Close modal">✕</button>
+        <span class="mono-cyan" id="pm-kicker">BUILD PREVIEW</span>
+        <button type="button" class="close-btn" id="pm-close" aria-label="Close modal">✕</button>
       </div>
       <div id="pm-body"></div>
     </div>
@@ -352,10 +406,10 @@
   <div class="modal-overlay" id="resume-modal" hidden aria-hidden="true">
     <div class="resume-sheet" role="dialog" aria-modal="true" aria-labelledby="resume-heading">
       <div class="resume-bar no-print">
-        <span class="mono-tag">KARTIK SHARMA · EXECUTIVE CV</span>
+        <span class="mono-cyan">KARTIK SHARMA · FULL EXECUTIVE CV</span>
         <div class="resume-bar-actions">
-          <button type="button" class="btn-primary btn-sm" id="print-resume-btn">Print / Save PDF</button>
-          <button type="button" class="icon-close" id="close-resume-btn" aria-label="Close resume">✕</button>
+          <button type="button" class="btn-funky btn-sm btn-grad" id="print-resume-btn">Print / Save PDF</button>
+          <button type="button" class="close-btn" id="close-resume-btn" aria-label="Close resume">✕</button>
         </div>
       </div>
       <article class="resume-paper">

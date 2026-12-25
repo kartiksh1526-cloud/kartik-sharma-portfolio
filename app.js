@@ -1,55 +1,59 @@
 /* ==========================================================================
-   KARTIK SHARMA — PORTFOLIO INTERACTIONS
+   KARTIK SHARMA — FUNKY SYNTH-POP INTERACTIONS
    ========================================================================== */
 
 const DEMO_PROJECTS = [
   {
     id: "campuspulse",
-    title: "CampusPulse — Student Utility & Fest App",
-    category: "app",
+    title: "CampusPulse",
     lane: "App Dev · Demo",
+    artClass: "art-app",
     summary:
-      "Cross-platform mobile and web companion for GGSIPU attendance tracking, class schedules, and college festival updates.",
-    tags: ["React", "Capacitor", "Firebase", "Tailwind CSS"],
+      "Cross-platform mobile & web companion for GGSIPU attendance tracking, class schedules, and college festival updates.",
+    tags: ["React", "Capacitor", "Firebase", "Tailwind"],
+    bars: [58, 86, 44, 94, 72],
     problem:
-      "First-year students often track 75% subject-wise attendance and changing event schedules manually across scattered documents.",
+      "First-year students often track 75% subject-wise attendance and fest schedules manually across scattered documents.",
     solution:
-      "Built a responsive React interface packaged with Capacitor for Android and synced with Firebase for real-time campus announcements and offline-safe attendance calculation."
+      "Built a responsive React interface packaged with Capacitor for Android and synced with Firebase for real-time campus announcements."
   },
   {
     id: "visionnote",
-    title: "VisionNote — Lecture & Whiteboard OCR Summarizer",
-    category: "ai",
+    title: "VisionNote",
     lane: "AI / ML · Demo",
+    artClass: "art-ai",
     summary:
-      "Python and OpenCV pipeline that sharpens whiteboard photographs and summarizes lecture notes into structured revision bullets.",
+      "Python & OpenCV pipeline that sharpens classroom whiteboard photos and summarizes lecture notes into clean study bullets.",
     tags: ["Python", "OpenCV", "FastAPI", "LLM APIs"],
+    bars: [48, 92, 76, 84, 62],
     problem:
-      "Classroom whiteboard photos and handwritten notes captured on phones are difficult to search and revise before exams.",
+      "Classroom whiteboard photos and handwritten notes captured on phones are hard to search and revise before exams.",
     solution:
-      "Applied adaptive thresholding in OpenCV to enhance legibility, extracted text blocks via FastAPI, and structured concise study summaries."
+      "Applied adaptive thresholding in OpenCV to sharpen text legibility, extracted blocks via FastAPI, and structured concise revision bullets."
   },
   {
     id: "devtrack",
-    title: "DevTrack — Daily Coding & Study Dashboard",
-    category: "web",
+    title: "DevTrack",
     lane: "Web Dev · Demo",
+    artClass: "art-web",
     summary:
       "Full-stack web dashboard to log daily C and Python practice sessions, track coding streaks, and manage sprint tasks.",
     tags: ["Next.js", "TypeScript", "PostgreSQL", "REST APIs"],
+    bars: [74, 60, 90, 68, 96],
     problem:
-      "Maintaining daily consistency across coursework and personal coding practice requires a unified, distraction-free log.",
+      "Maintaining daily consistency across BCA coursework and personal coding practice needs one distraction-free log.",
     solution:
       "Designed a modular web tracker with study timers, progress analytics, and clean RESTful persistence."
   },
   {
     id: "quicksplit",
-    title: "QuickSplit — Group Expense Ledger",
-    category: "app",
+    title: "QuickSplit",
     lane: "App & Web · Demo",
+    artClass: "art-app",
     summary:
-      "Lightweight expense splitter for student group outings and shared purchases with instant net settlement summaries.",
+      "Lightweight group expense splitter for student outings and shared purchases with instant net settlement summaries.",
     tags: ["React Native", "JavaScript", "Node.js", "SQLite"],
+    bars: [82, 46, 74, 88, 64],
     problem:
       "Splitting shared group expenses across multiple payers often results in confusing manual calculations.",
     solution:
@@ -57,7 +61,7 @@ const DEMO_PROJECTS = [
   }
 ];
 
-function initNavigation() {
+function initNav() {
   const btn = document.getElementById("mobile-menu-btn");
   const nav = document.getElementById("mobile-nav");
 
@@ -101,24 +105,31 @@ function renderProjects(filter = "all") {
   const grid = document.getElementById("projects-grid");
   if (!grid) return;
 
-  const items = filter === "all" ? DEMO_PROJECTS : DEMO_PROJECTS.filter((p) => p.category === filter);
+  const list = filter === "all" ? DEMO_PROJECTS : DEMO_PROJECTS.filter((p) => p.category === filter);
 
-  grid.innerHTML = items
+  grid.innerHTML = list
     .map(
       (p) => `
-      <article class="project-card">
-        <div class="project-top">
-          <span class="pill pill-blue">${p.lane}</span>
-          <span class="mono-muted">2026</span>
+      <article class="arcade-card">
+        <div class="arcade-art ${p.artClass}">
+          <div class="arcade-art-top">
+            <span class="arcade-lane">${p.lane}</span>
+            <button type="button" class="arcade-expand" data-pid="${p.id}">Inspect ⤢</button>
+          </div>
+          <div class="arcade-wave" aria-hidden="true">
+            ${p.bars.map((h) => `<span style="height:${h}%"></span>`).join("")}
+          </div>
         </div>
-        <h3>${p.title}</h3>
-        <p>${p.summary}</p>
-        <div class="tag-list">
-          ${p.tags.map((t) => `<span>${t}</span>`).join("")}
-        </div>
-        <div class="project-foot">
-          <button type="button" class="btn-link" data-pid="${p.id}">View Details →</button>
-          <span class="mono-muted">GitHub Pending</span>
+        <div class="arcade-body">
+          <h3>${p.title}</h3>
+          <p>${p.summary}</p>
+          <div class="arcade-tags">
+            ${p.tags.map((t) => `<span>${t}</span>`).join("")}
+          </div>
+          <div class="arcade-foot">
+            <button type="button" class="arcade-btn" data-pid="${p.id}">Open Preview →</button>
+            <span class="nc-year">Demo · 2026</span>
+          </div>
         </div>
       </article>
     `
@@ -129,9 +140,9 @@ function renderProjects(filter = "all") {
 function initProjects() {
   renderProjects("all");
 
-  document.querySelectorAll(".filter-btn").forEach((btn) => {
+  document.querySelectorAll(".fbtn").forEach((btn) => {
     btn.addEventListener("click", () => {
-      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+      document.querySelectorAll(".fbtn").forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
       renderProjects(btn.dataset.filter || "all");
     });
@@ -155,15 +166,15 @@ function initProjects() {
 
     kicker.textContent = p.lane.toUpperCase();
     body.innerHTML = `
-      <h3 id="pm-title" style="margin:0 0 0.5rem;font-size:1.3rem;">${p.title}</h3>
-      <p style="margin:0 0 1rem;color:var(--ink-secondary);font-size:0.93rem;">${p.summary}</p>
-      <div class="tag-list">${p.tags.map((t) => `<span>${t}</span>`).join("")}</div>
+      <h3 id="pm-title" style="margin:0 0 0.5rem;font-family:var(--font-display);font-size:1.45rem;">${p.title}</h3>
+      <p style="margin:0 0 1rem;color:var(--ink-muted);font-size:0.93rem;">${p.summary}</p>
+      <div class="arcade-tags">${p.tags.map((t) => `<span>${t}</span>`).join("")}</div>
       <div class="modal-sec">
-        <h4>Problem Statement</h4>
+        <h4>Problem &amp; Scope</h4>
         <p>${p.problem}</p>
       </div>
       <div class="modal-sec">
-        <h4>Implementation Approach</h4>
+        <h4>System Architecture</h4>
         <p>${p.solution}</p>
       </div>
     `;
@@ -218,7 +229,7 @@ function initResumeAndContact() {
     const email = "kartiksh1526@gmail.com";
     try {
       await navigator.clipboard.writeText(email);
-      showToast("Email copied to clipboard");
+      showToast("Email copied: kartiksh1526@gmail.com");
     } catch {
       showToast(email);
     }
@@ -228,7 +239,7 @@ function initResumeAndContact() {
     const phone = "8882736325";
     try {
       await navigator.clipboard.writeText(phone);
-      showToast("Phone number copied");
+      showToast("Phone copied: +91 88827 36325");
     } catch {
       showToast(phone);
     }
@@ -246,7 +257,7 @@ function showToast(msg) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  initNavigation();
+  initNav();
   initProjects();
   initResumeAndContact();
 });
