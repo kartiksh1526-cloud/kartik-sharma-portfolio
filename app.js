@@ -225,6 +225,14 @@ function initResumeAndContact() {
     });
   });
 
+  const emailLink = document.getElementById("email-compose-link");
+  if (emailLink && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
+    emailLink.href =
+      "mailto:kartiksh1526@gmail.com?subject=Let%27s%20Connect%20%E2%80%94%20Kartik%20Sharma&body=Hi%20Kartik%2C%0A%0A";
+    emailLink.removeAttribute("target");
+    emailLink.removeAttribute("rel");
+  }
+
   document.getElementById("copy-email-btn")?.addEventListener("click", async () => {
     const email = "kartiksh1526@gmail.com";
     try {
