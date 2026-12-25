@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kartik Sharma — Software, Web &amp; AI/ML Developer | BCA Portfolio</title>
+  <meta name="description" content="Portfolio of Kartik Sharma — BCA 1st Year student at Tecnia Institute of Advanced Studies (GGSIPU), New Delhi. Focused on Web Development, App Development, AI/ML, Python, and C." />
+  <meta name="theme-color" content="#FFFFFF" />
+  <meta property="og:title" content="Kartik Sharma — Web, App &amp; AI/ML Developer" />
+  <meta property="og:description" content="BCA 1st Year @ TIAS, New Delhi · SIH 2026 Selected, 1× College Hackathon Winner, #2 CTF Flag Hunt, Technovision Graphic Designer." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Clean Executive Header -->
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">KS</span>
+        <span class="brand-text">Kartik Sharma</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-nav-resume" id="open-resume-btn">Resume</button>
+        <button type="button" class="menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">BCA 1ST YEAR · TECNIA INSTITUTE OF ADVANCED STUDIES (GGSIPU)</p>
+          <h1 class="hero-title">
+            Kartik Sharma
+            <span>Web, App &amp; AI/ML Developer</span>
+          </h1>
+          <p class="hero-desc">
+            First-year Bachelor of Computer Applications student based in New Delhi, building
+            practical applications across <strong>Web Development</strong>, <strong>App Development</strong>,
+            and <strong>AI/ML</strong> with core foundations in <strong>Python</strong> and <strong>C</strong>.
+            Selected for Smart India Hackathon (SIH) 2026 and Graphic Designer for Technovision 2026.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <button type="button" class="btn-secondary" id="hero-resume-btn">View Resume</button>
+            <a href="#contact" class="btn-text">Contact Me →</a>
+          </div>
+        </div>
+
+        <!-- Clean Executive Snapshot Card -->
+        <aside class="profile-card" aria-label="Profile Summary">
+          <div class="profile-card-head">
+            <span class="mono-tag">PROFILE OVERVIEW</span>
+            <span class="status-tag">Open to Opportunities</span>
+          </div>
+
+          <dl class="profile-rows">
+            <div>
+              <dt>Education</dt>
+              <dd>BCA (1st Semester) · TIAS, New Delhi</dd>
+            </div>
+            <div>
+              <dt>Core Domains</dt>
+              <dd>Web Dev · App Dev · AI / ML</dd>
+            </div>
+            <div>
+              <dt>Languages</dt>
+              <dd>Python, C, JavaScript, TypeScript, SQL</dd>
+            </div>
+            <div>
+              <dt>Key Milestones</dt>
+              <dd>SIH 2026 Selected · 1× Hackathon Winner · #2 CTF</dd>
+            </div>
+            <div>
+              <dt>Campus Role</dt>
+              <dd>Graphic Designer — Technovision 2026</dd>
+            </div>
+            <div>
+              <dt>Strengths</dt>
+              <dd>Quick Learner · Team-Oriented · Adaptable</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01. Projects Section -->
+    <section class="section container" id="projects">
+      <div class="section-head">
+        <div>
+          <span class="section-label">01 · Projects</span>
+          <h2 class="section-title">Selected Builds</h2>
+          <p class="section-sub">Demo showcase projects across Web, App, and AI/ML (updating with GitHub repositories soon).</p>
+        </div>
+
+        <div class="filter-tabs" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="web">Web Dev</button>
+          <button type="button" class="filter-btn" data-filter="app">App Dev</button>
+          <button type="button" class="filter-btn" data-filter="ai">AI / ML</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- 02. Achievements Section -->
+    <section class="section container" id="achievements">
+      <div class="section-head">
+        <div>
+          <span class="section-label">02 · Achievements</span>
+          <h2 class="section-title">Hackathons &amp; Competitions</h2>
+        </div>
+      </div>
+
+      <div class="achievements-grid">
+        <article class="card card-accent">
+          <div class="card-meta">
+            <span class="pill pill-navy">SIH 2026</span>
+            <span class="mono-muted">2026</span>
+          </div>
+          <h3>Selected for Smart India Hackathon 2026</h3>
+          <p>Cleared the college internal screening round at Tecnia Institute of Advanced Studies with a functional prototype to represent the institute at SIH 2026.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-meta">
+            <span class="pill pill-blue">1st Place</span>
+            <span class="mono-muted">2026</span>
+          </div>
+          <h3>College Hackathon Winner</h3>
+          <p>Won 1st place in a college-level hackathon by designing, building, and presenting a working MVP under strict sprint constraints.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-meta">
+            <span class="pill">#2 Rank</span>
+            <span class="mono-muted">2026</span>
+          </div>
+          <h3>CTF Flag Hunt — Runner-Up</h3>
+          <p>Secured #2 overall placement in Capture The Flag challenges covering web inspection, OSINT, cipher decoding, and Python scripting.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-meta">
+            <span class="pill">3 Events</span>
+            <span class="mono-muted">2026</span>
+          </div>
+          <h3>Competitive Hackathon Sprints</h3>
+          <p>Participated in 3 hackathons during 1st year, contributing across frontend architecture, API integration, and rapid product prototyping.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03. Experience Section -->
+    <section class="section container" id="experience">
+      <div class="section-head">
+        <div>
+          <span class="section-label">03 · Experience</span>
+          <h2 class="section-title">Campus Leadership &amp; Readiness</h2>
+        </div>
+      </div>
+
+      <div class="experience-grid">
+        <article class="card">
+          <div class="card-meta">
+            <span class="pill pill-navy">College Fest</span>
+            <span class="mono-muted">Nov – Dec 2026</span>
+          </div>
+          <h3>Graphic Designer — Technovision 2026</h3>
+          <p class="role-sub">Tecnia Institute of Advanced Studies</p>
+          <ul class="clean-list">
+            <li>Designed high-resolution event posters, stage banners, and social media visuals using Adobe Photoshop and Canva.</li>
+            <li>Collaborated with fest coordinators to translate event briefs into consistent visual identities on tight deadlines.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-meta">
+            <span class="pill">Current Status</span>
+            <span class="mono-muted">Present</span>
+          </div>
+          <h3>Fresher — Aspiring IT &amp; Software Developer</h3>
+          <p class="role-sub">Seeking Entry-Level Opportunities &amp; Internships</p>
+          <ul class="clean-list">
+            <li>Building full-stack web, mobile, and Python/C projects alongside 1st-semester BCA coursework.</li>
+            <li>Eager to contribute strong problem-solving, adaptability, and clean UI execution to engineering teams.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04. Technical Skills Section -->
+    <section class="section container" id="skills">
+      <div class="section-head">
+        <div>
+          <span class="section-label">04 · Technical Skills</span>
+          <h2 class="section-title">Stack &amp; Core Competencies</h2>
+        </div>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skills-categories">
+          <div class="skill-group">
+            <h3>Programming Languages</h3>
+            <div class="tag-list">
+              <span>Python</span><span>C</span><span>JavaScript</span><span>TypeScript</span><span>HTML5</span><span>CSS3</span><span>SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Web &amp; App Development</h3>
+            <div class="tag-list">
+              <span>React</span><span>Next.js</span><span>Tailwind CSS</span><span>Node.js</span><span>Express</span><span>React Native</span><span>Capacitor</span><span>REST APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>AI / ML &amp; Data</h3>
+            <div class="tag-list">
+              <span>NumPy</span><span>Pandas</span><span>Scikit-Learn</span><span>OpenCV</span><span>LLM APIs</span><span>Prompt Engineering</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Design, Productivity &amp; Tools</h3>
+            <div class="tag-list">
+              <span>Adobe Photoshop</span><span>Figma</span><span>Canva</span><span>MS Office</span><span>Git</span><span>GitHub</span><span>Firebase</span><span>PostgreSQL</span><span>Vercel</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. Education Section -->
+    <section class="section container" id="education">
+      <div class="section-head">
+        <div>
+          <span class="section-label">05 · Education</span>
+          <h2 class="section-title">Academic Background</h2>
+        </div>
+      </div>
+
+      <div class="edu-grid">
+        <article class="card card-accent">
+          <div class="card-meta">
+            <span class="pill pill-navy">Present</span>
+            <span class="mono-muted">1st Semester</span>
+          </div>
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p class="role-sub">Tecnia Institute of Advanced Studies (GGSIPU), New Delhi</p>
+          <p>Coursework in C Programming, Web Technologies, Computer Fundamentals, and Mathematics.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-meta">
+            <span class="pill">Class XII</span>
+            <span class="mono-muted">2026</span>
+          </div>
+          <h3>Senior Secondary — Commerce</h3>
+          <p class="role-sub">Kendriya Vidyalaya, Janakpuri</p>
+          <p>Completed Senior Secondary board examination with <strong>68% marks</strong>.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-meta">
+            <span class="pill">Class X</span>
+            <span class="mono-muted">2024</span>
+          </div>
+          <h3>Secondary School</h3>
+          <p class="role-sub">Kendriya Vidyalaya, Janakpuri</p>
+          <p>Completed Secondary board examination with <strong>71% marks</strong>.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06. Contact Section -->
+    <section class="section container" id="contact">
+      <div class="contact-card">
+        <div class="contact-copy">
+          <span class="section-label">06 · Contact</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-sub">
+            Open to internships, entry-level developer opportunities, and hackathon collaborations. Based in New Delhi, India.
+          </p>
+        </div>
+
+        <div class="contact-links">
+          <div class="contact-row">
+            <a href="mailto:kartiksh1526@gmail.com" class="btn-primary">kartiksh1526@gmail.com</a>
+            <button type="button" class="btn-secondary" id="copy-email-btn">Copy Email</button>
+            <a href="tel:+918882736325" class="btn-secondary">+91 88827 36325</a>
+            <button type="button" class="btn-secondary" id="copy-phone-btn">Copy Phone</button>
+          </div>
+
+          <div class="contact-row">
+            <a href="https://github.com/kartiksh1526-cloud" target="_blank" rel="noopener noreferrer" class="link-chip">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/kartik-sharma-6b3058441/" target="_blank" rel="noopener noreferrer" class="link-chip">LinkedIn ↗</a>
+            <button type="button" class="link-chip link-chip-accent" id="contact-resume-btn">View Full Resume</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>© 2026 Kartik Sharma · New Delhi, India</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="project-modal" hidden aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+      <div class="modal-top">
+        <span class="mono-tag" id="pm-kicker">PROJECT DETAILS</span>
+        <button type="button" class="icon-close" id="pm-close" aria-label="Close modal">✕</button>
+      </div>
+      <div id="pm-body"></div>
+    </div>
+  </div>
+
+  <!-- Same-Tab Full Executive Resume Modal -->
+  <div class="modal-overlay" id="resume-modal" hidden aria-hidden="true">
+    <div class="resume-sheet" role="dialog" aria-modal="true" aria-labelledby="resume-heading">
+      <div class="resume-bar no-print">
+        <span class="mono-tag">KARTIK SHARMA · EXECUTIVE CV</span>
+        <div class="resume-bar-actions">
+          <button type="button" class="btn-primary btn-sm" id="print-resume-btn">Print / Save PDF</button>
+          <button type="button" class="icon-close" id="close-resume-btn" aria-label="Close resume">✕</button>
+        </div>
+      </div>
+      <article class="resume-paper">
+        <header class="rp-head">
+          <div>
+            <h2 id="resume-heading">KARTIK SHARMA</h2>
+            <p class="rp-sub">WEB &amp; APP DEVELOPER | AI/ML ENTHUSIAST · PYTHON &amp; C · BCA 1ST YEAR</p>
+            <p class="rp-line">
+              New Delhi, India &nbsp;|&nbsp; +91 8882736325 &nbsp;|&nbsp;
+              <a href="mailto:kartiksh1526@gmail.com">kartiksh1526@gmail.com</a> &nbsp;|&nbsp;
+              <a href="https://www.linkedin.com/in/kartik-sharma-6b3058441/" target="_blank" rel="noopener noreferrer">linkedin.com/in/kartik-sharma-6b3058441</a> &nbsp;|&nbsp;
+              <a href="https://github.com/kartiksh1526-cloud" target="_blank" rel="noopener noreferrer">github.com/kartiksh1526-cloud</a>
+            </p>
+          </div>
+        </header>
+
+        <section class="rp-sec">
+          <h3>PROFESSIONAL SUMMARY</h3>
+          <p class="rp-summary">
+            Enthusiastic and hands-on 1st-year BCA student at Tecnia Institute of Advanced Studies (GGSIPU) building practical
+            projects across Web Development, App Development, and AI/ML with core foundations in Python and C. Selected for
+            the Smart India Hackathon (SIH) 2026 from the college internal round, 1× College Hackathon Winner, and #2 place
+            finisher in a Capture The Flag (CTF) Flag Hunt across 3+ competitive hackathon sprints. Combines technical
+            execution with creative visual leadership as Graphic Designer for the college technology festival Technovision
+            (Nov – Dec 2026), bringing strong Adobe Photoshop skills, adaptability, and a quick-learning mindset to
+            entry-level engineering and internship teams.
+          </p>
+        </section>
+
+        <section class="rp-sec">
+          <h3>TECHNICAL SKILLS</h3>
+          <ul>
+            <li><strong>Programming Languages:</strong> Python, C, JavaScript, TypeScript, HTML5, CSS3, SQL</li>
+            <li><strong>Web &amp; App Development:</strong> React, Next.js, Tailwind CSS, Node.js, Express, React Native, Capacitor, REST APIs, Responsive Web Design</li>
+            <li><strong>AI &amp; Machine Learning:</strong> NumPy, Pandas, Scikit-Learn, OpenCV, LLM APIs, Prompt Engineering</li>
+            <li><strong>Design &amp; Productivity:</strong> Adobe Photoshop, Figma, Canva, MS Office (Word, PowerPoint, Excel)</li>
+            <li><strong>Databases &amp; Developer Tools:</strong> Git, GitHub, VS Code, Firebase, PostgreSQL, SQLite, Vercel</li>
+            <li><strong>Core Strengths:</strong> Quick Learner, Positive Attitude, Team-Oriented, Adaptable &amp; Eager to Learn</li>
+          </ul>
+        </section>
+
+        <section class="rp-sec">
+          <h3>FLAGSHIP PROJECTS</h3>
+
+          <div class="rp-entry">
+            <div class="rp-entry-head">
+              <strong>CampusPulse | Student Utility &amp; Fest Companion App</strong>
+              <span>2026</span>
+            </div>
+            <div class="rp-entry-sub">App &amp; Web Developer · React, Capacitor, Firebase, Tailwind CSS</div>
+            <ul>
+              <li><strong>Problem &amp; Scope:</strong> Addressed fragmented college timetable tracking, 75% attendance eligibility checks, and event discovery for GGSIPU BCA students.</li>
+              <li><strong>System Architecture:</strong> Built a responsive React interface wrapped with Capacitor for Android and synced with Firebase for real-time campus announcements.</li>
+              <li><strong>Key Outcome:</strong> Delivered an offline-safe attendance calculator showing exact classes required or spareable per subject.</li>
+            </ul>
+          </div>
+
+          <div class="rp-entry">
+            <div class="rp-entry-head">
+              <strong>VisionNote | AI Lecture &amp; Whiteboard OCR Summarizer</strong>
+              <span>2026</span>
+            </div>
+            <div class="rp-entry-sub">AI/ML &amp; Backend Developer · Python, OpenCV, FastAPI, LLM APIs</div>
+            <ul>
+              <li><strong>Pipeline Design:</strong> Implemented OpenCV adaptive thresholding and contrast preprocessing to sharpen classroom whiteboard and handwritten note photos.</li>
+              <li><strong>AI Summarization:</strong> Integrated structured LLM prompts via FastAPI to convert raw extracted text into concise exam-revision bullet notes.</li>
+            </ul>
+          </div>
+
+          <div class="rp-entry">
+            <div class="rp-entry-head">
+              <strong>DevTrack | Daily Coding Streak &amp; Habit Dashboard</strong>
+              <span>2026</span>
+            </div>
+            <div class="rp-entry-sub">Full-Stack Web Developer · Next.js, TypeScript, PostgreSQL, REST APIs</div>
+            <ul>
+              <li><strong>Architecture:</strong> Built a modular web tracker with Pomodoro coding sprint timers, C/Python practice logs, and visual streak analytics.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="rp-sec">
+          <h3>HACKATHONS &amp; COMPETITIVE ACHIEVEMENTS</h3>
+
+          <div class="rp-entry">
+            <div class="rp-entry-head">
+              <strong>Smart India Hackathon (SIH) 2026 | Internal Round Selection</strong>
+              <span>2026</span>
+            </div>
+            <div class="rp-entry-sub">Tecnia Institute of Advanced Studies · Qualified Team Member</div>
+            <ul>
+              <li><strong>Qualification:</strong> Cleared the internal college screening round with a working prototype and earned selection to represent TIAS at Smart India Hackathon 2026.</li>
+            </ul>
+          </div>
+
+          <div class="rp-entry">
+            <div class="rp-entry-head">
+              <strong>College Hackathon | 1st Place Winner</strong>
+              <span>2026</span>
+            </div>
+            <div class="rp-entry-sub">1× Hackathon Winner · Rapid Prototyping Track</div>
+            <ul>
+              <li><strong>Execution:</strong> Co-built and pitched a working MVP under strict sprint deadlines, securing 1st place among participating campus teams.</li>
+            </ul>
+          </div>
+
+          <div class="rp-entry">
+            <div class="rp-entry-head">
+              <strong>CTF Flag Hunt | #2 Place (Runner-Up)</strong>
+              <span>2026</span>
+            </div>
+            <div class="rp-entry-sub">Capture The Flag Competition · 2nd Overall</div>
+            <ul>
+              <li><strong>Performance:</strong> Ranked #2 by solving web inspection, OSINT, cipher, and Python scripting challenges across 3+ hackathon/competition arenas.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="rp-sec">
+          <h3>EDUCATION &amp; ACADEMICS</h3>
+
+          <div class="rp-entry">
+            <div class="rp-entry-head">
+              <strong>Tecnia Institute of Advanced Studies (GGSIPU), New Delhi</strong>
+              <span>2026 – 2029 (Currently: 1st Semester)</span>
+            </div>
+            <div class="rp-entry-sub">Bachelor of Computer Applications (BCA)</div>
+            <ul>
+              <li><strong>Relevant Coursework:</strong> Programming in C, Web Technologies (HTML/CSS/JS), Computer Fundamentals, Mathematics &amp; Computing Logic.</li>
+            </ul>
+          </div>
+
+          <div class="rp-entry">
+            <div class="rp-entry-head">
+              <strong>Kendriya Vidyalaya, Janakpuri, New Delhi</strong>
+              <span>Completed 2026</span>
+            </div>
+            <div class="rp-entry-sub">Senior Secondary (Class XII – Commerce) — 68% Marks</div>
+          </div>
+
+          <div class="rp-entry">
+            <div class="rp-entry-head">
+              <strong>Kendriya Vidyalaya, Janakpuri, New Delhi</strong>
+              <span>Completed 2024</span>
+            </div>
+            <div class="rp-entry-sub">Secondary (Class X) — 71% Marks</div>
+          </div>
+        </section>
+
+        <section class="rp-sec">
+          <h3>LEADERSHIP &amp; EXPERIENCE</h3>
+
+          <div class="rp-entry">
+            <div class="rp-entry-head">
+              <strong>Technovision 2026 (College Technology Festival) | Graphic Designer</strong>
+              <span>Nov – Dec 2026</span>
+            </div>
+            <div class="rp-entry-sub">Tecnia Institute of Advanced Studies · Creative &amp; Media Team</div>
+            <ul>
+              <li><strong>Visual Identity &amp; Creatives:</strong> Designed event posters, stage banners, and social media campaign graphics using Adobe Photoshop and Canva on tight fest timelines.</li>
+              <li><strong>Team Collaboration:</strong> Partnered with fest organizers and coordinators to turn event briefs into crisp, student-engaging visual assets.</li>
+            </ul>
+          </div>
+
+          <div class="rp-entry">
+            <div class="rp-entry-head">
+              <strong>Entry-Level / Internship Readiness | Fresher</strong>
+              <span>Present</span>
+            </div>
+            <ul>
+              <li><strong>Objective:</strong> Seeking an entry-level developer or internship opportunity to apply foundational Web, App, Python, and C skills and contribute to real production teams.</li>
+            </ul>
+          </div>
+        </section>
+      </article>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
